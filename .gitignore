@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.venv/
+
+# Streamlit cache
+.streamlit/
+
+# PyInstaller build
+build/
+dist/
+*.spec
+
+# Credentials
+credentials.json
+
+# Project documentation and other files
+# Odkomentuj, jeśli chcesz zignorować te pliki
+# .github/
+# 1.Vertex_AI.md
+# 2.Vision_AI.md
+# 3.Natural_Language.md
+# 4.Text-to-Speech.md
+# 5.Modele_AI_Gemini.md
+desktop.ini
+
